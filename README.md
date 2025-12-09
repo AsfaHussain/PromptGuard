@@ -1,5 +1,5 @@
-🚨 The Problem
-AI assistants like ChatGPT, Copilot, and Claude are vulnerable to hidden command injections on websites. When you ask AI to browse and summarize pages, hackers can plant invisible commands that hijack the AI to:
+🚨 The Problem: 
+AI assistants that do tasks, fill forms, visits websites on your behalf, are vulnerable to hidden command injections on websites. When you ask AI to browse and summarize pages, hackers can plant invisible commands that hijack the AI to:
 
 Transfer money 💸
 
